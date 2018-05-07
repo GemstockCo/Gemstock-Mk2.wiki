@@ -4,4 +4,4 @@ Here you'll find everything about the gemstock.
 
 ### Guide book:
 
-### parts list:
+### Parts list:
