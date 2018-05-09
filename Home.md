@@ -1,4 +1,4 @@
-## Welcome to the Gemstock-Mk2 wiki!
+# Welcome to the Gemstock-Mk2 wiki!
 
 Here you'll find everything about the gemstock.
 
