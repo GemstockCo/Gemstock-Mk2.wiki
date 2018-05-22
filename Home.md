@@ -1,16 +1,14 @@
 # Welcome to the Gemstock-Mk2 wiki!
 
 ### *!Under construction!*
-Here you'll find everything about the gemstock.
+Here you'll find everything about the Gemstock.
 
 ***
 
 ### Guide book:
-[Guide book index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index)
-Here you will find a overview of all chapters covered in the Wiki for the assembly, or you can go directly to the page by using the overview on the right side of the page.
+In the [Guide book index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) you will find an overview of all chapters covered in the Wiki for the assembly, or you can go directly to the page by using the overview on the right side of any Wiki page.
 
 ***
 
 ### B.O.M. - Bill Of Materials:
-The [Bill Of Materials](https://github.com/GemstockCo/Gemstock-Mk2/wiki/B.O.M.---Bill-Of-Materials) that are needed to build a Gemstock MK2 can be found here, you will need your own slicing software and your own extruder.
-Alternatively you can use our Gemstruder when released.
+In the [Bill Of Materials](https://github.com/GemstockCo/Gemstock-Mk2/wiki/B.O.M.---Bill-Of-Materials) are all the parts needed to build a Gemstock MK2, this does not include parts for the Gemstruder or other any other extruder, neither does it include your own slicing software (such as Simplify3d, RepetierHost, or Pronterface to name a few).
