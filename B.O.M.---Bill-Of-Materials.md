@@ -26,7 +26,10 @@ If you find anything to be missing from the list please [contact us](https://git
 - 6x F623ZZ Bearings
 - 3x 625ZZ Bearings
 - 3x GT2 16T Pulleys
-- 102x M5x
+- Scews, nuts and bolts:
+  - 102x M5x
+  - xx M4x
+  - xx M3x
 
 ##### *Other:*
 - 1x [Printer parts set](https://github.com/GemstockCo/Gemstock-Mk2/tree/master/Printer%20STLs)
@@ -34,5 +37,6 @@ If you find anything to be missing from the list please [contact us](https://git
 - 6x 8x10x300mm 3K Carbon tubes
 - 1x 300x5mm round mirror
 - 1m PTFE Tube (2mm ID/4mm OD)
-- 1m Cable management wrap
+- 1m Cable management wrap (6mm)
+- 10m 22AWG Wire
 - a handfull of cable ties
