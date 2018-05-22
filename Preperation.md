@@ -12,7 +12,7 @@ Also make sure you have the right tools available, you will need;
 - Screwdrivers of various sizes
 - Digital multi-meter
 - Pliers
-- Alan keys
+- Alan keys (hex-head keys)
 - Rubber hammer (or a regular one and a piece of cloth/towel)
 - Cyanoacrylate glue
 - Saw (if you still need to cut your effector arms or vertex rods to the right size)
