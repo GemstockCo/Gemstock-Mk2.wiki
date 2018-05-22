@@ -22,6 +22,8 @@ When placed correctly you can now insert 3x M5 bolts to fasten the newly threade
 
 Next you can fasten the inside of the M5 bolts so it tightens it's grip on the aluminium extrusions.
 
+After you've tightened all the bolts it's time for the 
+
 ***
 
 [Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-2---Top-vertex)
