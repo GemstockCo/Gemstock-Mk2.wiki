@@ -25,4 +25,5 @@ Then off we go to the first step of the assembly.
 
 ***
 
-[Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
+[Previous](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) - 
+[Next](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
