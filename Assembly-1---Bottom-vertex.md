@@ -2,9 +2,25 @@
 
 ***
 
-We shall start our construction by putting our M5x10 bolts through the bottom vertex from the inside-out and attaching the DIN 439 M5 nuts on the other side, do not tighten these bolts yet!
+We shall start our construction by using our M5 tap and die set to thread the 2060 and 2040 extrusions.
+Take your time and use enough lubrication.
 
-Next 
+[*Image of threading aluminium extrusions*]
+
+Next put the M5x10 bolts through the bottom vertices from the inside-out and attaching the DIN 439 M5 nuts on the outside, do not tighten these bolts yet!
+
+[*Image of bottom vertex with M5 bolts and nuts*]
+
+Now insert 4x DIN 439 M5 nuts into the single slot rail of your aluminiums extrusions, these will be needed later.
+
+[*Image of 2060 with loose nuts*]
+
+Next, on the same side of all your vertices, insert the 2060 aluminium extrusion over the DIN 439 M5 nuts and push them all the way to the end against the corner.
+When placed correctly you can now insert 3x M5 bolts to fasten the newly threaded holes of the 2060 aluminium extrusion to the bottom vertex.
+
+[*Double image of aluminium extrusions in bottom vertex and aluminium extrusion mounted with the 3xM5 bolts*]
+
+Next you can fasten the inside of the M5 bolts so it tightens it's grip on the aluminium extrusions.
 
 ***
 
