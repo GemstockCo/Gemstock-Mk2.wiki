@@ -27,9 +27,10 @@ If you find anything to be missing from the list please [contact us](https://git
 - 3x 625ZZ Bearings
 - 3x GT2 16T Pulleys
 - Scews, nuts and bolts:
-  - 102x M5x
+  - 102x M5x10mm
   - xx M4x
   - xx M3x
+  - 6x M2,5x10mm Screw
 
 ##### *Other:*
 - 1x [Printer parts set](https://github.com/GemstockCo/Gemstock-Mk2/tree/master/Printer%20STLs)
