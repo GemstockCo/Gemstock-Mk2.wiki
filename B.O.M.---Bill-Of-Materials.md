@@ -12,6 +12,10 @@ If you find anything to be missing from the list please [contact us](https://git
 - 4x Nema 17 stepper motor (48mm)
 - 1x 12V 20A Power supply
 - 1x 12V 310mm Round heated bed
+- 4x KW12-3 Microswitch
+- 1x E3D Hotend
+- 1x LCD 12864 full graphics smart controller
+- 1x 12V 50x50x15mm Radial Fan
 
 ##### *Hardware:*
 - 3x 300mm 2060 aluminium extrusion
