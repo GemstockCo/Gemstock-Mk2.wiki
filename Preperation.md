@@ -6,7 +6,7 @@ The first step is to make sure you have every part available and in working orde
 
 Check your printed parts for any major defects or warping and that you have enough hardware to assemble your Gemstock Mk2.
 
-Have your favorite beverage at hand for consumption during the assembly, we don't want anyone dehydrating during the assembly. ;)
+Have your favorite beverage at hand for consumption during the assembly, we don't want anyone dehydrating during the assembly. :wink: 
 
 Also make sure you have the right tools available, you will need;
 - Screwdrivers of various sizes
