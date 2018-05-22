@@ -18,6 +18,10 @@ Also make sure you have the right tools available, you will need;
 - Saw (of you still need to cut your effector arms to the right size)
 - Scissor
 
+Got all that?
+Good!
+Then off we go to the first step of the assembly.
+
 ***
 
 [Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
