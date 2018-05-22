@@ -22,3 +22,5 @@
 - [First print](https://github.com/GemstockCo/Gemstock-Mk2/wiki/First-print)
 
 These pages are still under construction.
+
+                         [Start building](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation)
