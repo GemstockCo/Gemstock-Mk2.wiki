@@ -27,3 +27,4 @@ If you find anything to be missing from the list please [contact us](https://git
 - 1x [Printer parts set](https://github.com/GemstockCo/Gemstock-Mk2/tree/master/Printer%20STLs)
 - a handfull of cable ties
 - 1x 300x5mm round mirror
+- 7m GT2 Timing belt
