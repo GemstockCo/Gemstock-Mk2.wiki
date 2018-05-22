@@ -13,7 +13,7 @@ Also make sure you have the right tools available, you will need;
 - Digital multi-meter
 - Pliers
 - Alan keys
-- Rubber hammer (or a regular one and a piece of cloth/towel)
+- Rubber mallet (or a regular hammer and a piece of cloth/fabric/towel)
 - Cyanoacrylate glue
 - Saw (of you still need to cut your effector arms to the right size)
 - Scissor
