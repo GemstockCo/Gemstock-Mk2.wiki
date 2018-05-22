@@ -1,7 +1,8 @@
 ### Bill Of Materials:
-Return [Home]()
+Return [Home](https://github.com/GemstockCo/Gemstock-Mk2/wiki)
 
-Here you will find a list of 
+Here you will find a list of all parts needed to build a Gemstock MK2.
+If you find anything to be missing from the list please contact us.
 
 ***
 
