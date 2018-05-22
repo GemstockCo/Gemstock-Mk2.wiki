@@ -11,7 +11,7 @@
 - [Assembly 3 - Joining the vertices together](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-3---Joining-the-vertices-together)
 - [Assembly 4 - Assembling the frame](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-4---Assembling-the-frame)
 - [Assembly 5 - Assembling the sliders](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-5---Assembling-the-sliders)
-- [Assembly 6 - Assembling the effector arms]
+- [Assembly 6 - Assembling the effector arms](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-6---Assembling-the-effector-arms)
 - [Assembly 7 - Assembling the effector]
 - [Assembly 8 - Misc.]
 - [Assembly 9 - Electronics]
