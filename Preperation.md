@@ -2,4 +2,4 @@
 
 ***
 
-[Next step](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
+[Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
