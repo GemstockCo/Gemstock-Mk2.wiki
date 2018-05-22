@@ -11,6 +11,7 @@ Have your favorite beverage at hand for consumption during the assembly, we don'
 Also make sure you have the right tools available, you will need;
 - Screwdrivers of various sizes
 - Digital multi-meter
+- M5 Tap and die set
 - Pliers
 - Alan keys (hex-head keys)
 - Rubber hammer (or a regular one and a piece of cloth/towel)
