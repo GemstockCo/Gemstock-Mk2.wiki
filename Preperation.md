@@ -15,7 +15,7 @@ Also make sure you have the right tools available, you will need;
 - Pliers
 - Alan keys (hex-head keys)
 - Rubber hammer (or a regular one and a piece of cloth/towel)
-- Cyanoacrylate glue
+- Cyanoacrylate glue (CA Glue)
 - Saw (if you still need to cut your effector arms or vertex rods to the right size)
 - Scissors
 
