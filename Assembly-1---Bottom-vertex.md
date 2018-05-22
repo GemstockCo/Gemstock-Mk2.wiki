@@ -16,13 +16,21 @@ Now insert 4x DIN 439 M5 nuts into the single slot rail of your aluminiums extru
 [*Image of 2060 with loose nuts*]
 
 Next, on the same side of all your vertices, insert the 2060 aluminium extrusion over the DIN 439 M5 nuts and push them all the way to the end against the corner.
+
 When placed correctly you can now insert 3x M5 bolts to fasten the newly threaded holes of the 2060 aluminium extrusion to the bottom vertex.
 
 [*Double image of aluminium extrusions in bottom vertex and aluminium extrusion mounted with the 3xM5 bolts*]
 
 Next you can fasten the inside of the M5 bolts so it tightens it's grip on the aluminium extrusions.
 
-After you've tightened all the bolts it's time for the 
+Next we attach the stepper motors to the vertices, grab your stepper motors and use 4x M3x? bolts to attach them to the bottom vertex
+
+After you've tightened all the bolts it's time to mount the Bed Mount to the bottom vertices.
+Use 4x M4x? bolts to mount the bed mount and at the same time use 2x M5x10 bolts to also attach it to 2 of the 4 loose DIN 439 M5 nuts in the 2060 aluminium extrusion.
+
+[*Image of bottom vertex with M4 bolts and M5 bolts attached*]
+
+
 
 ***
 
