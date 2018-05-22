@@ -9,7 +9,7 @@ If you find anything to be missing from the list please [contact us](https://git
 ##### *Electronics:*
 - 1x Control board
 - 4x Stepper drivers
-- 4x Nema 17 stepper motor
+- 4x Nema 17 stepper motor (48mm)
 - 1x 12V 20A Power supply
 - 1x 12V 310mm Round heated bed
 
