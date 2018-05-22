@@ -8,7 +8,7 @@
 - [Preperation](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation)
 - [Assembly 1 - Bottom vertex](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
 - [Assembly 2 - Top vertex](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-2---Top-vertex)
-- [Assembly 3 - Joining the vertices together]
+- [Assembly 3 - Joining the vertices together](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-3---Joining-the-vertices-together)
 - [Assembly 4 - Assembling the frame]
 - [Assembly 5 - Assembling the sliders]
 - [Assembly 6 - Assembling the effector arms]
