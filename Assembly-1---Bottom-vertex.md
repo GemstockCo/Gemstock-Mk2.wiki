@@ -23,9 +23,13 @@ When placed correctly you can now insert 3x M5 bolts to fasten the newly threade
 
 Next you can fasten the inside of the M5 bolts so it tightens it's grip on the aluminium extrusions.
 
-Next we attach the stepper motors to the vertices, grab your stepper motors and use 4x M3x? bolts to attach them to the bottom vertex
+Next we attach the stepper motors to the vertices, grab your stepper motors and use 4x M3x? bolts to attach them to the bottom vertex.
 
-After you've tightened all the bolts it's time to mount the Bed Mount to the bottom vertices.
+Make sure the stepper motor connectors are to the side, otherwise you will barely be able to reach them later on when connecting the wires.
+
+[*Double image of stepper motor mounted from the front and from the back to show connector orientation*]
+
+After you've tightened all the bolts on your stepper it's time to mount the bed mount to the bottom vertices.
 Use 4x M4x? bolts to mount the bed mount and at the same time use 2x M5x10 bolts to also attach it to 2 of the 4 loose DIN 439 M5 nuts in the 2060 aluminium extrusion.
 
 [*Image of bottom vertex with M4 bolts and M5 bolts attached*]
