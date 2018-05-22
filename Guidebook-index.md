@@ -16,7 +16,7 @@
 - [Assembly 8 - Misc.](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-8---Misc.)
 - [Assembly 9 - Electronics](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-9---Electronics)
 - [Calibration 1 - Firmware](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Calibration-1---Firmware)
-- [Calibration 2 - Bed leveling]
+- [Calibration 2 - Bed leveling](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Calibration-2---Bed-leveling)
 - [Calibration 3 - Z-height]
 - [Calibration 4 - Extruder]
 - [First print]
