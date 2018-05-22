@@ -46,3 +46,7 @@ If you find anything to be missing from the list please [contact us](https://git
 - 1m Cable management wrap (6mm)
 - 10m 22AWG Wire
 - a handfull of cable ties
+
+***
+
+If your confident you have gathered all parts necessary you can start [building your Gemstock Mk2](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation).
