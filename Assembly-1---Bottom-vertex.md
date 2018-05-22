@@ -34,7 +34,11 @@ Use 4x M4x? bolts to mount the bed mount and at the same time use 2x M5x10 bolts
 
 [*Image of bottom vertex with M4 bolts and M5 bolts attached*]
 
+You should now have 3 identical vertices that each have a 2060 aluminium extrusion and a stepper motor attached and have 2x DIN 439 M5 nuts loose in the top of the rails as shown.
 
+[*Image of 3 identical bottom vertices with 2060 and steppers mounted*]
+
+Alright, let's move on to the the next step. Assembling the top vertices.
 
 ***
 
