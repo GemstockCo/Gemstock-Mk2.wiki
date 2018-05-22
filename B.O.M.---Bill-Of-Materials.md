@@ -14,7 +14,9 @@ If you find anything to be missing from the list please [contact us](https://git
 - 
 
 ##### *Hardware:*
-- 1x 
+- 3x 300mm 2060 aluminium extrusion
+- 3x 300mm 2040 aluminium extrusion
+- 6x 10x1000mm smooth rods
 
 ##### *Other:*
 - 1x [Printer parts set](https://github.com/GemstockCo/Gemstock-Mk2/tree/master/Printer%20STLs)
