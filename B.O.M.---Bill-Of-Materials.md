@@ -45,6 +45,7 @@ If you find anything to be missing from the list please [contact us](https://git
 - 1m PTFE Tube (2mm ID/4mm OD)
 - 1m Cable management wrap (6mm)
 - 10m 22AWG Wire
+- 3m of fishing wire
 - a handfull of cable ties
 
 ***
