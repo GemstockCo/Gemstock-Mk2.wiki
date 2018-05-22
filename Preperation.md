@@ -2,7 +2,7 @@
 
 ***
 
-The first step is to make sure you have every part available and in wokring order.
+The first step is to make sure you have every part available and in working order.
 
 Check your printed parts for any major defects or warping and that you have enough hardware to assemble your Gemstock Mk2.
 
