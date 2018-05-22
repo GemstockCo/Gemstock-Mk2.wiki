@@ -13,10 +13,10 @@ Also make sure you have the right tools available, you will need;
 - Digital multi-meter
 - Pliers
 - Alan keys
-- Rubber mallet (or a regular hammer and a piece of cloth/fabric/towel)
+- Rubber hammer (or a regular one and a piece of cloth/towel)
 - Cyanoacrylate glue
-- Saw (of you still need to cut your effector arms to the right size)
-- Scissor
+- Saw (if you still need to cut your effector arms or vertex rods to the right size)
+- Scissors
 
 Got all that?
 Good!
