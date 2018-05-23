@@ -1,7 +1,5 @@
 # Building the Gemstock Mk2
 
-***
-
 ### Chapters:
 - [Preperation](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation)
 - [Assembly 1 - Bottom vertex](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
