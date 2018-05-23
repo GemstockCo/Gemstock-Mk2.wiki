@@ -1,7 +1,3 @@
-### *!Under construction!*
-
-***
-
 For the top vertices we take almost the same steps as for the bottom vertices except for that it's slightly easier.
 
 Put the M5x10 bolts through the top vertices from the inside-out and attaching the DIN 439 M5 nuts on the outside, also do not tighten these bolts yet!
