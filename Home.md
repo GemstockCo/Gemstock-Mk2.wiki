@@ -2,7 +2,7 @@
 
 Here you'll find everything about the Gemstock.
 
-*_Please note that this Wiki will be ever expanding and updating, what you see on any page page may not be final_*
+**_Please note that this Wiki will be ever expanding and updating, what you see on any page page may not be final_**
 
 ***
 
