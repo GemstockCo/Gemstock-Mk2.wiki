@@ -1,6 +1,7 @@
 # Welcome to the Gemstock-Mk2 wiki!
 
 Here you'll find everything about the Gemstock.
+
 Please note that this Wiki will be ever expanding and updating, what you see on any page page may not be final
 
 ***
