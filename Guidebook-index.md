@@ -1,7 +1,5 @@
 # Building the Gemstock Mk2
 
-### *!Under construction!*
-
 ***
 
 ### Chapters:
