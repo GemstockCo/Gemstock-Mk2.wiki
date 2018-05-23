@@ -1,7 +1,3 @@
-### *!Under construction!*
-
-***
-
 The first step is to make sure you have every part available and in working order.
 
 Check your printed parts for any major defects or warping and that you have enough hardware to assemble your Gemstock Mk2.
@@ -25,5 +21,5 @@ Then off we go to the first step of the assembly.
 
 ***
 
-[Previous](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) - 
-[Next](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
+[index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) - 
+[Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
