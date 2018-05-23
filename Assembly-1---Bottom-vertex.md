@@ -38,6 +38,6 @@ Alright, let's move on to the the next step. Assembling the top vertices.
 
 ***
 
-[Index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index)
-[Previous chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation)
+[Index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) - 
+[Previous chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation) - 
 [Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-2---Top-vertex)
