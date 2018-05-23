@@ -21,5 +21,5 @@ Then off we go to the first step of the assembly.
 
 ***
 
-[index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) - 
+[Index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index) - 
 [Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-1---Bottom-vertex)
