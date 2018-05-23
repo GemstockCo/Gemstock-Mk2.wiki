@@ -1,7 +1,3 @@
-### *!Under construction!*
-
-***
-
 We shall start our construction by using our M5 tap and die set to thread the 2060 and 2040 extrusions.
 Take your time and use enough lubrication.
 
@@ -42,4 +38,6 @@ Alright, let's move on to the the next step. Assembling the top vertices.
 
 ***
 
+[Index](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Guidebook-index)
+[Previous chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Preperation)
 [Next chapter](https://github.com/GemstockCo/Gemstock-Mk2/wiki/Assembly-2---Top-vertex)
