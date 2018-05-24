@@ -12,7 +12,7 @@ Now keep working and slides the aluminium extrusions over the bolts untill again
 
 Repeat these steps for the other vertices.
 
-Done? Alright, let's move on to the the next step. Assembling the frame.
+Done both halves? Alright, let's move on to the the next step. Assembling the frame.
 
 ***
 
