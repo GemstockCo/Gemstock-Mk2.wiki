@@ -1,6 +1,6 @@
 Now it's time to make some Illuminati signs out of the parts you just built.
 
-If you have not already done so, put the rest of the M5x10 bolts through the vertices from the inside-out and attaching the DIN 439 M5 nuts on the outside, also do not tighten these bolts yet! (I sense a pattern here)
+If you have not already done so, put the rest of the M5x10 bolts through the vertices from the inside-out and attaching the DIN 439 M5 nuts on the outside, again, do not tighten these bolts yet! (I sense a pattern here)
 
 Now slide the vertices into each other, do this at the same time or the parts will not fit.
 
