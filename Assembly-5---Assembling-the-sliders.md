@@ -9,6 +9,7 @@ Use 4x M3x12mm for the bearings in the slider on the inner bearings.
 
 [Image of sliders with bearings and screws installed]
 
+Don't forget to push the magnets into their holes
 Put your sliders aside for now and grab your 3x M3x25mm bolts, M3 nuts, M3 washers and 6x F623ZZ bearings, we'll now start building the belt idler.
 
 The order of the idler assembly is:
@@ -33,7 +34,7 @@ Now grab your timing belt and make a small loop on one side and tighten those do
 
 [Image of timing belt tie-wrap loop]
 
-
+Now place your belt over the idler and grab your slider.
 
 ---
 
